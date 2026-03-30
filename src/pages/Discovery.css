@@ -1,0 +1,117 @@
+/* src/pages/Discovery.css */
+
+.discovery {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+  color: #111; /* ensure dark text on light background */
+}
+
+/* Intro */
+.discovery-intro {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.discovery-title {
+  font-size: 2.2rem;
+  margin-bottom: 0.75rem;
+}
+
+.discovery-subtitle {
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+  opacity: 0.9;
+}
+
+/* Graph Grid */
+.discovery-graphs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.75rem;
+  margin-bottom: 3rem;
+}
+
+.graph-card {
+  background-color: #ffffff; /* light card */
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.graph-title {
+  font-size: 1.15rem;
+  margin-bottom: 0.75rem;
+  color: #111;
+}
+
+.graph-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 0.75rem;
+}
+
+.graph-text {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #333;
+}
+
+/* Questions section */
+.discovery-questions {
+  margin-top: 1rem;
+}
+
+.questions-title {
+  font-size: 1.6rem;
+  margin-bottom: 0.75rem;
+  color: #111;
+}
+
+.questions-intro,
+.questions-outro {
+  font-size: 0.98rem;
+  line-height: 1.6;
+  max-width: 900px;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.questions-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.question-item {
+  background-color: #f5f5f8; /* light grey */
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.question-item strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: #111;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .discovery {
+    padding: 1.5rem 1rem 3rem;
+  }
+
+  .discovery-title {
+    font-size: 1.7rem;
+  }
+}

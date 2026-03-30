@@ -1,0 +1,124 @@
+/* src/pages/Finishing.css */
+
+.finishing-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f5f6fa;
+  color: #222;
+}
+
+.finishing-header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+.finishing-img {
+  width: 100%;
+  max-width: 900px;
+  margin: 1rem auto 0.5rem;
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.finishing-header p {
+  max-width: 800px;
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+}
+
+.finishing-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.finishing-section {
+  margin-top: 2.5rem;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.finishing-section h2 {
+  margin-bottom: 0.3rem;
+}
+
+.finishing-section-text {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.finishing-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.finishing-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.finishing-table th,
+.finishing-table td {
+  padding: 0.55rem 0.6rem;
+  text-align: left;
+  border-bottom: 1px solid #e2e4ea;
+}
+
+.finishing-table thead th {
+  background: #f0f2f7;
+  font-weight: 600;
+}
+
+.finishing-table tbody tr:hover {
+  background: #f9fafc;
+}
+
+.finishing-bar-col {
+  width: 180px;
+}
+
+.finishing-bar-track {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: #e4e6ef;
+  overflow: hidden;
+}
+
+.finishing-bar {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.finishing-bar-positive {
+  background: #1e90ff;
+}
+
+.finishing-bar-negative {
+  background: #ff6b6b;
+}
+
+.finishing-summary ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.2rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .finishing-page {
+    padding: 1.5rem 1rem 3rem;
+  }
+
+  .finishing-bar-col {
+    width: 140px;
+  }
+}
